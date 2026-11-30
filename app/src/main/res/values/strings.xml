@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mazive</string>
+    <string name="descricao_acessibilidade">O Mazive usa a acessibilidade só para ler e responder aos menus do USSD da operadora quando faz uma transferência. Não lê mais nada.</string>
+</resources>

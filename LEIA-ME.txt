@@ -1,0 +1,8 @@
+COMO COLOCAR NO GITHUB (no computador)
+
+1. Extrai este zip. Abre a pasta "mazive-app" que aparece.
+2. No GitHub, abre o teu repositorio > Add file > Upload files.
+3. Dentro da pasta "mazive-app", carrega em Ctrl+A (seleciona tudo, incluindo a pasta ".github") e ARRASTA para a pagina do GitHub.
+4. Espera os ficheiros carregarem, e carrega no botao verde "Commit changes".
+5. Vai a Actions: a tarefa arranca sozinha (3 a 5 minutos).
+6. Quando ficar verde, vai a Releases (lado direito do repositorio): la esta o mazive.apk.
